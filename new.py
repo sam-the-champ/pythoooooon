@@ -63,7 +63,7 @@ display_name = "  the ROCK  "
 new_promo_code = promo_code.upper()
 new_full_name = full_name.title()
 new_email = email.strip().lower()
-new_display_name = display_name.strip()
+new_display_name = display_name.strip().title()
 
 
 print(new_promo_code)
