@@ -61,3 +61,24 @@ print(f"Random number generated: {random_number}")
 # .shuffle() - shuffles the list in place
 # .choice() - returns a random element from the list
 # .randint() - returns a random integer between the two specified numbers (inclusive)
+
+
+
+# join function
+# transforms a list to a string by joining the elements of the list with a specified separator
+
+# here is the sytax ", ".join(skills), the sepereator comes first then the .join method and you pass 
+# the list as an argument to the .join method. 
+# The separator can be any string, including an empty string.
+
+first_result = "/".join(["mysite.com", "products", "sale"])
+second_result = "-".join(["2026", "05", "29"])
+third_result = " ".join(["hip", "hip", "hooray"])
+
+final_result = "".join(["p", "y", "t", "h", "o", "n"])
+
+print(first_result)
+print(second_result)
+print(third_result)
+print(final_result)
+
